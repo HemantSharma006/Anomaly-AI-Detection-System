@@ -1,0 +1,439 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 230px;
+  background-color: #111827;
+  padding: 28px 22px;
+  border-right: 1px solid #1f2937;
+}
+
+.logo {
+  color: #22d3ee;
+  margin-bottom: 45px;
+  font-size: 28px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.sidebar li:hover {
+  color: #22d3ee;
+}
+
+/* Main */
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.header button {
+  background-color: #06b6d4;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.header button:hover {
+  background-color: #0891b2;
+}
+
+/* Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.card {
+  background-color: #111827;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #06b6d4;
+}
+
+.card h3 {
+  color: #94a3b8;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.card h1 {
+  font-size: 30px;
+}
+
+/* Charts */
+
+.charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.chart-card {
+  background-color: #111827;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+}
+
+.chart-card h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Bottom Section */
+
+.bottom-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Table */
+
+.table-section {
+  background-color: #111827;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+}
+
+.table-section h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  color: #94a3b8;
+  border-bottom: 1px solid #1f2937;
+  font-size: 14px;
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #1f2937;
+  font-size: 14px;
+}
+
+tr:hover {
+  background-color: #1e293b;
+}
+
+.status {
+  background-color: #ef4444;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Info Panel */
+
+.info-panel {
+  background-color: #111827;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+}
+
+.info-panel h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+.info-card {
+  background-color: #1e293b;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.info-card h3 {
+  margin-bottom: 8px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.info-card p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Colors */
+
+.red {
+  color: #ef4444;
+}
+
+.green {
+  color: #22c55e;
+}
+
+.yellow {
+  color: #eab308;
+}
+.upload-btn {
+  background-color: #06b6d4;
+  color: white;
+  padding: 11px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.upload-btn:hover {
+  background-color: #0891b2;
+}
+.header-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.download-btn {
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #16a34a;
+}
+/* Insights */
+
+.insights-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.insight-card {
+  background-color: #111827;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+}
+
+.insight-card h3 {
+  color: #94a3b8;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.insight-card h2 {
+  font-size: 24px;
+}
+
+/* Summary */
+
+.summary-box {
+  background-color: #111827;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  margin-top: 25px;
+}
+
+.summary-box h2 {
+  margin-bottom: 12px;
+}
+
+.summary-box p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1200px) {
+
+  .charts,
+  .cards,
+  .insights-section,
+  .bottom-section {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 220px;
+  }
+
+  .main {
+    margin-left: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding: 20px;
+  }
+
+  .sidebar ul {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .sidebar ul li {
+    margin-bottom: 0;
+    font-size: 16px;
+  }
+
+  .main {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .header-buttons {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .cards,
+  .charts,
+  .insights-section,
+  .bottom-section {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  .summary-box h2 {
+    font-size: 32px;
+  }
+
+  .summary-box p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .logo {
+    font-size: 32px;
+  }
+
+  .header h1 {
+    font-size: 42px;
+  }
+
+  .header p {
+    font-size: 18px;
+  }
+
+  .card h1,
+  .insight-card h2 {
+    font-size: 28px;
+  }
+
+  .summary-box h2 {
+    font-size: 28px;
+  }
+
+  .summary-box p {
+    font-size: 16px;
+  }
+
+  .upload-btn,
+  .download-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  table th,
+  table td {
+    padding: 10px;
+  }
+}
+/* Pie Chart Labels */
+
+.recharts-pie-label-text {
+  font-size: 18px !important;
+  font-weight: 600;
+}

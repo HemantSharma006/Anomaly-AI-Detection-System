@@ -1,0 +1,5 @@
+Name,Gender,Age,City,Marks,Attendance_%,Study_Hours,Pass,Prediction
+Student_1,Male,24,Bangalore,34,88,24,0,-1
+Student_4,Male,21,Bangalore,38,98,12,0,-1
+Student_16,Male,21,Kolkata,42,50,24,0,-1
+Student_32,Male,22,Kolkata,30,71,5,0,-1
